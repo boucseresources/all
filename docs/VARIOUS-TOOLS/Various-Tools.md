@@ -4,6 +4,24 @@
 
  ---
 
+!!! info "ClassFriend - Classroom Bulk Downloader"
+    
+    Tool for downloading Social Media videos in one click:
+    
+    <a href="https://downloadavideo.rakibulhashanrabbi.com/">
+   ![Tool for downloading Social Media videos in one click](https://res.cloudinary.com/zopgecx6/image/upload/v1796418950/download-a-video-tool_isrsbz.jpg)
+    
+    </a>
+
+!!! info "ClassFriend - Classroom Bulk Downloader"
+    
+    Tool for downloading classroom attachments in Bulk in one click:
+    
+    <a href="https://chromewebstore.google.com/detail/nkhaofljpkojmfnjlclifdgpifglgbfc?utm_source=item-share-cb">
+   [ClassFriend - Classroom Bulk Downloader](https://lh3.googleusercontent.com/FWokImykSa3Qxl6FpPCs_L9KQ9Jny5xLhq7I3zog_6KOLj8VwpJqputtAzk4YTI6L-LZyl219_44NlDICNWj4LAfXeU=s800-w800-h500)
+    
+    </a>
+
 !!! info "Codenrun - Online code editor"
     
     Codenrun - Online code editor
