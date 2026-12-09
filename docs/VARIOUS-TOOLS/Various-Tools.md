@@ -12,14 +12,15 @@
 !!! info "DownloadAVideo -  Tool for downloading Social Media videos in one click"
     
     Tool for downloading Social Media videos in one click:
-  
-    <a href="https://downloadavideo.rakibulhashanrabbi.com/">     ![Tool for downloading Social Media videos in one click](https://res.cloudinary.com/zopgecx6/image/upload/v1796521933/download-a-video-tool_ycprxt.jpg)  </a>
+    [![Tool for downloading Social Media videos in one click](https://res.cloudinary.com/zopgecx6/image/upload/v1796521933/download-a-video-tool_ycprxt.jpg)](https://downloadavideo.rakibulhashanrabbi.com)
+   
+
 
 !!! info "ClassFriend - Classroom Bulk Downloader"
     
     Tool for downloading classroom attachments in Bulk in one click. ক্লাস রুমের সব ফাইল একসাথে download করার জন্য। 
-    
-    <a href="https://chromewebstore.google.com/detail/nkhaofljpkojmfnjlclifdgpifglgbfc?utm_source=item-share-cb">   [ClassFriend - Classroom Bulk Downloader](https://lh3.googleusercontent.com/FWokImykSa3Qxl6FpPCs_L9KQ9Jny5xLhq7I3zog_6KOLj8VwpJqputtAzk4YTI6L-LZyl219_44NlDICNWj4LAfXeU=s800-w800-h500)  </a>
+
+    [![ClassFriend - Classroom Bulk Downloader](https://res.cloudinary.com/zopgecx6/image/upload/v1796802451/promo-03_gsclfw.png)](https://chromewebstore.google.com/detail/nkhaofljpkojmfnjlclifdgpifglgbfc?utm_source=item-share-cb)
 
 !!! info "Codenrun - Online code editor"
     
