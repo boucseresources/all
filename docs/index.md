@@ -16,7 +16,7 @@ title: Home
 ---
 !!! success "Stay connected with the community"
 
-    Facbook Group: 
+    Facbook Group: [CSE Nation –Bangladesh Open University Edition](https://www.facebook.com/share/g/1Cr6GXVWcP/)
 
 ---
 ## সব সেমিস্টারের ফোল্ডার
